@@ -6,7 +6,7 @@
 
 **I spent years moving Brazilian federal services from paper queues to the web.<br>Now I teach programming — and I'm building, in public, toward full-stack software.**
 
-![Location](https://img.shields.io/badge/Bras%C3%ADlia%2C_Brazil-open_to_relocate_to_Finland-0a66c2?style=for-the-badge)
+![Location](https://img.shields.io/badge/Bras%C3%ADlia%2C_Brazil-open_to_relocate_country-0a66c2?style=for-the-badge)
 ![English](https://img.shields.io/badge/English-B2-2ea44f?style=for-the-badge)
 ![Spanish](https://img.shields.io/badge/Spanish-B2-2ea44f?style=for-the-badge)
 ![Finnish](https://img.shields.io/badge/Finnish-not_yet-lightgrey?style=for-the-badge)
@@ -23,8 +23,8 @@
 - 🧩 **Plone CMS specialist**: web content management, digital accessibility, migrating in-person services to digital, and training teams
 - 👨‍🏫 **Programming instructor**: C# for beginners since Jan 2025, web programming teacher since Nov 2025
 - 🎓 **BSc in Information Systems** in progress (2026–2027)
-- 🇫🇮 **Open to relocating to any region of Finland** for the right software role
-- 🔍 **Looking for:** a mid-level software / AI & automation role — remote, hybrid, or on-site in Finland
+- 🌍 **Open to relocate country** for the right software role
+- 🔍 **Looking for:** a mid-level software / AI & automation role — remote, hybrid, or on-site with relocation
 
 > What you see in this profile is exactly what it claims to be: real public-service
 > experience, real teaching, and a study portfolio built in December 2026 with
@@ -124,7 +124,7 @@ I'm looking for a **mid-level software role** — full-stack, Python/back-end, o
 AI & automation — where years of digital-service experience, teaching, and
 disciplined engineering practice are an asset while I keep growing as a
 developer. I'm based in **Brasília, Brazil**, available for remote work, and
-**open to relocating to any region of Finland**.
+**open to relocate country**.
 
 Languages: Portuguese · English (B2) · Spanish (B2) · Finnish (not yet)
 
@@ -133,4 +133,4 @@ Languages: Portuguese · English (B2) · Spanish (B2) · Finnish (not yet)
 📧 **[adrian.felipe25.la@gmail.com](mailto:adrian.felipe25.la@gmail.com)**
 
 If you're building digital services people actually depend on — especially in
-Finland — I'd like to talk.
+relocation — I'd like to talk.
