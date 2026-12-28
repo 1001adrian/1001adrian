@@ -66,6 +66,9 @@ timeline
 **Teaching & building with**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -88,7 +91,7 @@ timeline
 
 A study portfolio built in **December 2026** — small in scope, deliberately
 serious in engineering: Domain-Driven Design, Object Calisthenics, extensive
-automated tests, and CI on every repository. They are teaching/study projects,
+automated tests (511 across the 10 projects), and CI on every repository. They are teaching/study projects,
 not production systems, and each README says so plainly.
 
 > **Transparency:** this study portfolio was built in December 2026 with
@@ -97,9 +100,10 @@ not production systems, and each README says so plainly.
 
 | Project | What it shows | Stack | CI | Demo |
 |---|---|---|---|---|
+| **[comexstat-api](https://github.com/1001adrian/comexstat-api)** | Brazilian foreign-trade data API (MDIC/Comexstat open data): JWT auth with restricted writes, Alembic migrations, structured JSON logs, domain value objects validating NCM/UF/country, paginated queries, 57 tests | FastAPI · PostgreSQL · SQLAlchemy · Docker | [![CI](https://github.com/1001adrian/comexstat-api/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/comexstat-api/actions/workflows/ci.yml) | — |
 | **[task-api](https://github.com/1001adrian/task-api)** | REST API with correct status codes, pagination, filtering and sorting; DDD layers, aggregate invariants, 93 tests | Python (stdlib only) | [![CI](https://github.com/1001adrian/task-api/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/task-api/actions/workflows/ci.yml) | — |
-| **[service-desk-web](https://github.com/1001adrian/service-desk-web)** | Accessible digital service request panel — the kind of public-service flow I worked on for years, rebuilt as a modern front-end | React · TypeScript · Vite · Vitest | [![CI](https://github.com/1001adrian/service-desk-web/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/service-desk-web/actions/workflows/ci.yml) | [▶ Live](https://1001adrian.github.io/service-desk-web/) |
-| **[library-system](https://github.com/1001adrian/library-system)** | Library lending over SQLite: loans, due dates, late fines, accent-aware search, reports, schema migration | Python · SQLite | [![CI](https://github.com/1001adrian/library-system/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/library-system/actions/workflows/ci.yml) | — |
+| **[service-desk-web](https://github.com/1001adrian/service-desk-web)** | Accessible digital service request panel — the kind of public-service flow I worked on for years, rebuilt as a modern front-end, 42 tests | React · TypeScript · Vite · Vitest | [![CI](https://github.com/1001adrian/service-desk-web/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/service-desk-web/actions/workflows/ci.yml) | [▶ Live](https://1001adrian.github.io/service-desk-web/) |
+| **[library-system](https://github.com/1001adrian/library-system)** | Library lending over SQLite: loans, due dates, late fines, accent-aware search, reports, schema migration, 53 tests | Python · SQLite | [![CI](https://github.com/1001adrian/library-system/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/library-system/actions/workflows/ci.yml) | — |
 
 **More study projects:** [accessible-form](https://github.com/1001adrian/accessible-form) · [inventory-web](https://github.com/1001adrian/inventory-web) · [csharp-atm](https://github.com/1001adrian/csharp-atm) · [mini-cms](https://github.com/1001adrian/mini-cms) · [api-client](https://github.com/1001adrian/api-client) · [student-grades](https://github.com/1001adrian/student-grades)
 
@@ -132,5 +136,5 @@ Languages: Portuguese · English (B2) · Spanish (B2) · Finnish (not yet)
 
 📧 **[adrian.felipe25.la@gmail.com](mailto:adrian.felipe25.la@gmail.com)**
 
-If you're building digital services people actually depend on — especially in
-relocation — I'd like to talk.
+If you're building digital services people actually depend on, I'd like to
+talk — especially if relocation is part of the plan.
