@@ -2,11 +2,11 @@
 
 # Adrian Felipe Albuquerque Bezerra
 
-### Digital services specialist & programming instructor<br>building toward full-stack development
+### Digital services specialist & programming instructor
 
-**I spent years moving Brazilian federal services from paper queues to the web.<br>Now I teach programming — and I'm building, in public, toward full-stack software.**
+**I spent years moving Brazilian federal services from paper queues to the web.<br>Now I teach programming and build software in public.**
 
-![Location](https://img.shields.io/badge/Bras%C3%ADlia%2C_Brazil-open_to_relocate_country-0a66c2?style=for-the-badge)
+![Location](https://img.shields.io/badge/Bras%C3%ADlia%2C_Brazil-open_to_relocating_abroad-0a66c2?style=for-the-badge)
 ![English](https://img.shields.io/badge/English-B2-2ea44f?style=for-the-badge)
 ![Spanish](https://img.shields.io/badge/Spanish-B2-2ea44f?style=for-the-badge)
 ![Finnish](https://img.shields.io/badge/Finnish-not_yet-lightgrey?style=for-the-badge)
@@ -23,7 +23,7 @@
 - 🧩 **Plone CMS specialist**: web content management, digital accessibility, migrating in-person services to digital, and training teams
 - 👨‍🏫 **Programming instructor**: C# for beginners since Jan 2025, web programming teacher since Nov 2025
 - 🎓 **BSc in Information Systems** in progress (2026–2027)
-- 🌍 **Open to relocate country** for the right software role
+- 🌍 **Open to relocating abroad** for the right software role
 - 🔍 **Looking for:** a mid-level software / AI & automation role — remote, hybrid, or on-site with relocation
 
 > What you see in this profile is exactly what it claims to be: real public-service
@@ -91,17 +91,17 @@ serious in engineering: Domain-Driven Design, Object Calisthenics, extensive
 automated tests, and CI on every repository. They are teaching/study projects,
 not production systems, and each README says so plainly.
 
+> **Transparency:** this study portfolio was built in December 2026 with
+> AI assistance and reviewed by me. The dates in each repository are the
+> real ones — I would rather show honest history than a polished fiction.
+
 | Project | What it shows | Stack | CI | Demo |
 |---|---|---|---|---|
-| **[service-desk-web](https://github.com/1001adrian/service-desk-web)** | Accessible digital service request panel — the kind of public-service flow I worked on for years, rebuilt as a modern front-end | React · TypeScript · Vite · Vitest | [![CI](https://github.com/1001adrian/service-desk-web/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/service-desk-web/actions/workflows/ci.yml) | [▶ Live](https://1001adrian.github.io/service-desk-web/) |
 | **[task-api](https://github.com/1001adrian/task-api)** | REST API with correct status codes, pagination, filtering and sorting; DDD layers, aggregate invariants, 93 tests | Python (stdlib only) | [![CI](https://github.com/1001adrian/task-api/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/task-api/actions/workflows/ci.yml) | — |
-| **[accessible-form](https://github.com/1001adrian/accessible-form)** | Accessible digital service form with real Brazilian validation rules, input masks and non-aggressive error feedback | HTML · CSS · JavaScript | [![CI](https://github.com/1001adrian/accessible-form/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/accessible-form/actions/workflows/ci.yml) | [▶ Live](https://1001adrian.github.io/accessible-form/) |
-| **[inventory-web](https://github.com/1001adrian/inventory-web)** | Stock control with low-stock alerts, combined search/filter/sort, and state that is never conveyed by color alone | HTML · CSS · JavaScript | [![CI](https://github.com/1001adrian/inventory-web/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/inventory-web/actions/workflows/ci.yml) | [▶ Live](https://1001adrian.github.io/inventory-web/) |
-| **[csharp-atm](https://github.com/1001adrian/csharp-atm)** | Console ATM: PIN lockout, withdrawal limits, statement history, `decimal` money — the C# I teach, engineered properly | C# · .NET | [![CI](https://github.com/1001adrian/csharp-atm/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/csharp-atm/actions/workflows/ci.yml) | — |
+| **[service-desk-web](https://github.com/1001adrian/service-desk-web)** | Accessible digital service request panel — the kind of public-service flow I worked on for years, rebuilt as a modern front-end | React · TypeScript · Vite · Vitest | [![CI](https://github.com/1001adrian/service-desk-web/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/service-desk-web/actions/workflows/ci.yml) | [▶ Live](https://1001adrian.github.io/service-desk-web/) |
 | **[library-system](https://github.com/1001adrian/library-system)** | Library lending over SQLite: loans, due dates, late fines, accent-aware search, reports, schema migration | Python · SQLite | [![CI](https://github.com/1001adrian/library-system/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/library-system/actions/workflows/ci.yml) | — |
-| **[mini-cms](https://github.com/1001adrian/mini-cms)** | Content manager with draft/published workflow and unique slugs — my Plone years, distilled to teaching scale | Python · SQLite | [![CI](https://github.com/1001adrian/mini-cms/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/mini-cms/actions/workflows/ci.yml) | — |
-| **[api-client](https://github.com/1001adrian/api-client)** | JSON REST client with retries, exponential backoff, `Retry-After` handling, TTL cache and typed errors | Python (stdlib only) | [![CI](https://github.com/1001adrian/api-client/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/api-client/actions/workflows/ci.yml) | — |
-| **[student-grades](https://github.com/1001adrian/student-grades)** | Grade book with statistics per student/class/subject and validated CSV/JSON import & export | Python (stdlib only) | [![CI](https://github.com/1001adrian/student-grades/actions/workflows/ci.yml/badge.svg)](https://github.com/1001adrian/student-grades/actions/workflows/ci.yml) | — |
+
+**More study projects:** [accessible-form](https://github.com/1001adrian/accessible-form) · [inventory-web](https://github.com/1001adrian/inventory-web) · [csharp-atm](https://github.com/1001adrian/csharp-atm) · [mini-cms](https://github.com/1001adrian/mini-cms) · [api-client](https://github.com/1001adrian/api-client) · [student-grades](https://github.com/1001adrian/student-grades)
 
 ## How I engineer
 
@@ -124,7 +124,7 @@ I'm looking for a **mid-level software role** — full-stack, Python/back-end, o
 AI & automation — where years of digital-service experience, teaching, and
 disciplined engineering practice are an asset while I keep growing as a
 developer. I'm based in **Brasília, Brazil**, available for remote work, and
-**open to relocate country**.
+**open to relocating abroad**.
 
 Languages: Portuguese · English (B2) · Spanish (B2) · Finnish (not yet)
 
